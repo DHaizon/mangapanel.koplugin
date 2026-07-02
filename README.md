@@ -22,7 +22,7 @@ A [KOReader](https://github.com/koreader/koreader) plugin for reading manga and 
 
 | Format | Panel detection |
 |---|---|
-| CBZ / ZIP | Native (mupdf) + brightness fallback |
+| CBZ | Native (mupdf) + brightness fallback |
 | CBR | Brightness fallback |
 | JPG / PNG (single image) | Brightness fallback |
 
